@@ -10,3 +10,7 @@ AI-assisted research for @evch40. This archive contains intermediate Lean theore
 - `SkylineAudit.lean` prints allowed-axiom reports for key helpers.
 
 Lean 4.33.1 with Mathlib at `0df444a360eaa60ab8c11dca51a86af692955474`. The copied upstream statement module is retained to reproduce the helper builds (upstream commit `f68f59b28932ddf5916b36e9e8d6786e6d0f88b1`). Its conjecture declaration is the original open placeholder and is not used in the verified helpers.
+
+## Complete restricted branch
+
+`SkylineRestricted.lean` proves the exact one-roof shortening, saving at least two total units, when the global maximum height H is at most the number p of maximum-height roofs. This is the zero-or-one lower-contact branch. The one-contact, run-bound, no-adjacency, and top-budget files prove the auxiliary classifications and cost identities. All dependencies of the restricted theorem were checked with Lean 4.33.1 and use only the permitted standard axioms. Cases H−p+1≥2 remain outside this theorem.
