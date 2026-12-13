@@ -1,0 +1,12 @@
+# A401614: verified partial Lean results
+
+AI-assisted research for @evch40. This archive contains intermediate Lean theorems for the [exact skyline problem](https://lefttosolve.com/p/oeis-a401614), not a proof or disproof of its monotonicity conjecture.
+
+- `P0Certificate.lean` checks the arithmetic closure of the 12-state zero-budget table from @brennanmceachran's earlier notes. It does not prove the geometric interpretation of the table.
+- `SkylineCut.lean`, `SkylineBoundary.lean`, `SkylineTwoCuts.lean`, and `SkylineMaxGap.lean` verify structural visibility and degree identities for cuts and maximum-height gaps.
+- `SkylineBounded.lean` verifies the bound on the length of degree-dominated skylines of bounded height.
+- `SkylineRepair.lean` verifies a conditional roof-removal operation.
+- `SkylineComparison.lean` verifies the explicit two-top comparison family and its cost.
+- `SkylineAudit.lean` prints allowed-axiom reports for key helpers.
+
+Lean 4.33.1 with Mathlib at `0df444a360eaa60ab8c11dca51a86af692955474`. The copied upstream statement module is retained to reproduce the helper builds (upstream commit `f68f59b28932ddf5916b36e9e8d6786e6d0f88b1`). Its conjecture declaration is the original open placeholder and is not used in the verified helpers.
