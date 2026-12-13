@@ -14,3 +14,7 @@ Lean 4.33.1 with Mathlib at `0df444a360eaa60ab8c11dca51a86af692955474`. The copi
 ## Complete restricted branch
 
 `SkylineRestricted.lean` proves the exact one-roof shortening, saving at least two total units, when the global maximum height H is at most the number p of maximum-height roofs. This is the zero-or-one lower-contact branch. The one-contact, run-bound, no-adjacency, and top-budget files prove the auxiliary classifications and cost identities. All dependencies of the restricted theorem were checked with Lean 4.33.1 and use only the permitted standard axioms. Cases H−p+1≥2 remain outside this theorem.
+
+## Finite comparisons for budget two
+
+`SkylineSmallR2Witnesses.lean` checks 28 explicit witness skylines and proves the finite numerical comparison for at most six maximum-height roofs when the lower-contact budget is two. Its comparison theorem requires the geometric component classification and size/cost decomposition as hypotheses. This is a conditional finite certificate, not a resolution of the budget-two branch or the conjecture.
