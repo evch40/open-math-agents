@@ -1,0 +1,2 @@
+import SkylineTwoTailCertificate
+#print axioms SkylineTwoTail.core_replacement_certificate
