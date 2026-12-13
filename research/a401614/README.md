@@ -18,3 +18,5 @@ Lean 4.33.1 with Mathlib at `0df444a360eaa60ab8c11dca51a86af692955474`. The copi
 ## Finite comparisons for budget two
 
 `SkylineSmallR2Witnesses.lean` checks 28 explicit witness skylines and proves the finite numerical comparison for at most six maximum-height roofs when the lower-contact budget is two. Its comparison theorem requires the geometric component classification and size/cost decomposition as hypotheses. This is a conditional finite certificate, not a resolution of the budget-two branch or the conjecture.
+
+The checked `SkylineTwoTailGeometry.lean` and `SkylineTwoTailEdges.lean` files establish the profile geometry and exact visibility relations for a budget-two replacement core with two attached tails. They do not yet establish all degrees or the total-cost inequality for that branch.
